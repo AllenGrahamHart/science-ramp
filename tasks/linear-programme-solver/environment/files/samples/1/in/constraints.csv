@@ -1,0 +1,5 @@
+name,relation,rhs
+labour,<=,9
+steel,<=,13
+supply,>=,-2
+blend,=,2.5

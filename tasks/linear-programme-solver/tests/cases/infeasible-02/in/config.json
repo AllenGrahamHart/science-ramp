@@ -1,0 +1,6 @@
+{
+  "sense": "minimise",
+  "variables": "run7_variables.csv",
+  "constraints": "run7_constraints.csv",
+  "coefficients": "run7_coefficients.csv"
+}

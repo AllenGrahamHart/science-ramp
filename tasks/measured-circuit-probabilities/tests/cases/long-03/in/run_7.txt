@@ -1,0 +1,474 @@
+qubits 4
+bits 4
+matrix mix 2 0.18762052566237486 0.1550785480522618 -0.39549401786236743 0.05231693796871752 0.042944002435227606 0.30706885291376645 -0.3719427324129195 0.7396754275701698 0.1380176983612207 0.5001569452939296 -0.36033647859718304 -0.016845470578528702 -0.6220183382946128 0.07144075033596771 0.4455150408370022 -0.10086501738032282 0.35868392215201506 -0.01559970742466398 0.7339789664474112 -0.30211596922780437 -0.35313532933157454 0.16270914141690881 0.03686594999454472 0.29759937378378115 -0.6870126343557623 0.26581847311832985 0.25649408643482163 0.12220013798735657 0.05153972406060852 0.5983466967926859 0.11455150869751307 0.053244047748025485
+apply h 1 ctrl 2,0
+apply s 3 ctrl 2
+apply s 0 ctrl 3,1
+measure 2 2
+apply h 2 ctrl 1,!0 if 2=1
+apply s 0 ctrl 1,3
+reset 3
+apply ry(0.9793) 3 if 1=0
+apply p(2.9978) 0 ctrl 2,1
+measure 1 0
+apply t 0 ctrl 1,!2
+apply s 0 ctrl 3
+apply z 3 ctrl !0
+measure 0 0
+apply ry(2.1922) 0 ctrl 1 if 2=0
+apply x 0 ctrl !1,2
+apply p(0.3019) 0
+apply p(2.3429) 0 ctrl 3,1
+measure 2 2
+apply rx(1.4871) 0 ctrl 1
+apply swap 1,3 ctrl 0,!2
+apply y 1 ctrl 3
+measure 3 2
+apply rx(-1.8999) 3 ctrl 1,!2
+apply z 3 ctrl 0,2
+reset 1
+apply t 0 ctrl 3
+reset 2
+apply ry(-0.5978) 1 ctrl !0,3
+measure 3 1
+apply t 3 ctrl 1
+measure 2 3
+apply ry(-1.1095) 1 ctrl !2,!0 if 2=0
+apply t 0 ctrl 3,1
+apply rx(-2.5287) 3 ctrl 1,0
+apply swap 3,2
+reset 2
+apply x 2 ctrl 1
+apply x 2
+apply mix 3,2 ctrl !1
+measure 3 1
+apply h 2 ctrl !3,0 if 0=0
+apply mix 2,1
+measure 0 1
+apply ry(-0.3468) 3 if 3=1
+apply x 3 ctrl !2
+apply ry(-0.381) 2 ctrl 1
+apply t 3 ctrl 2,0
+
+measure 0 2
+apply rz(-2.8377) 2 ctrl 0,1
+measure 2 3
+apply rx(1.5664) 3 if 0=0
+apply h 3 ctrl 2,!1
+apply h 0 ctrl 1
+reset 2
+apply rx(-2.8726) 1 ctrl 2,0
+apply ry(-2.8719) 0 ctrl 1
+reset 1
+apply ry(-2.2397) 0 ctrl 1,2
+# next block
+apply rx(-2.3486) 2 ctrl 1
+apply ry(1.9424) 1 ctrl 0,2
+measure 1 3
+
+apply h 1 ctrl !0
+apply mix 1,0 ctrl 2,3
+apply rx(1.2235) 1 ctrl !0,!3
+measure 3 0
+apply z 1 ctrl 3
+measure 0 1
+apply ry(1.0869) 0 ctrl 3,!1
+apply y 2
+measure 0 1
+apply mix 1,0 ctrl 2 if 3=0
+apply h 0 ctrl 2,1
+apply swap 0,2 ctrl 1
+apply mix 2,1 ctrl !3,0
+measure 2 1
+apply rx(0.2508) 1
+apply rx(-0.2994) 3 ctrl !0,2
+apply rx(0.3967) 3 ctrl 2
+measure 1 2
+apply ry(0.7796) 2 ctrl 1,3
+apply h 0 ctrl !2,1
+apply h 1 ctrl 0,2
+measure 0 2
+apply rx(2.3588) 2 ctrl 0 if 0=1
+apply ry(-1.7376) 0 ctrl !1,3
+apply p(-1.2945) 1 ctrl 3,!2
+apply t 2 ctrl 3,!0
+measure 2 2
+apply ry(1.295) 0 if 1=1
+apply rz(2.7485) 1 ctrl 3,0
+apply x 0 ctrl 2
+reset 3
+apply s 1
+apply h 3
+measure 3 2
+apply mix 2,3 ctrl 1
+reset 1
+apply mix 0,3 ctrl 1,2
+apply t 0 ctrl 2
+measure 3 3
+apply p(-2.0603) 2
+reset 0
+apply ry(-1.8121) 1 if 2=1
+apply rx(-2.3115) 2 ctrl !0,!3
+measure 0 1
+apply p(-2.7467) 2 ctrl !3,!0
+apply swap 1,3 ctrl !0,2
+measure 3 3
+apply swap 2,3 ctrl 1
+apply rz(2.9288) 3
+measure 0 1
+apply rx(2.3657) 1 if 0=1
+apply rx(1.4565) 0 ctrl 3,2
+apply y 0 ctrl 3,2
+apply h 0 ctrl 2
+measure 3 3
+apply ry(2.5114) 2 ctrl !3,0
+apply ry(1.4534) 0 ctrl 2,!3
+measure 0 3
+apply ry(0.3911) 0 ctrl !1 if 3=1
+apply mix 3,2
+apply h 3 ctrl 2
+reset 2
+apply ry(2.5139) 3 ctrl 2
+apply x 3 ctrl !0
+apply ry(-1.6197) 0
+measure 3 2
+apply ry(-1.7949) 0 ctrl 2
+apply t 1 ctrl !2,3
+measure 2 1
+apply p(-0.8131) 0 ctrl 2
+measure 2 3
+apply ry(-0.7792) 1 if 1=1
+apply rz(1.3117) 0
+apply x 1 ctrl 3,0
+reset 3
+apply ry(2.9003) 0 ctrl 3
+apply swap 1,2 ctrl 0,3
+apply t 1 ctrl 2,3
+measure 2 0
+apply x 2
+measure 2 0
+apply ry(0.2358) 2 ctrl 1 if 0=1
+apply z 0 ctrl 1,2
+apply ry(-1.5307) 2 ctrl 0,3
+measure 2 1
+apply ry(1.7879) 1 ctrl 2
+apply rz(2.7084) 1 ctrl 2
+measure 3 1
+apply ry(-1.6596) 3 ctrl 1
+apply rz(-0.8629) 2 ctrl 1,0
+apply p(-2.3322) 1 ctrl 2
+reset 0
+apply ry(-1.3217) 0 ctrl 3,!1 if 0=0
+apply h 0 ctrl 3,2
+apply rx(0.4498) 3 ctrl 0,2
+apply h 1
+reset 1
+apply swap 1,2 ctrl 0,!3
+apply h 0 ctrl 2,!3
+apply p(2.8737) 2 ctrl 1
+measure 2 1
+apply h 0 ctrl 1
+measure 2 2
+apply ry(1.8553) 0 if 1=0
+apply ry(1.915) 0
+measure 2 2
+apply mix 1,3 ctrl 2 if 2=1
+apply rx(-1.4354) 0 ctrl 1,2
+measure 0 2
+apply h 2 ctrl !1
+apply p(2.5649) 1 ctrl !0
+reset 3
+apply mix 1,0 ctrl !3,2 if 1=0
+apply s 2 ctrl 1
+# ---
+apply swap 1,0
+apply ry(-0.2966) 1 ctrl !0
+measure 0 1
+apply ry(0.8975) 2 ctrl 1 if 0=1
+apply p(2.8212) 1 ctrl 0,2
+measure 2 0
+apply h 1 ctrl !2 if 1=0
+apply rz(0.3321) 1 ctrl !2
+apply rz(-2.972) 0 ctrl 3,2
+apply swap 2,0 ctrl !3
+measure 2 0
+apply mix 1,0 ctrl 3,2 if 3=0
+apply swap 3,0 ctrl 2,1
+apply t 1 ctrl 3,0
+measure 0 3
+apply ry(-2.6779) 0 ctrl 3
+apply ry(1.2621) 2 ctrl 1
+apply y 2 ctrl 0,!3
+measure 2 1
+apply ry(2.2705) 2 if 1=0
+apply h 2 ctrl 0
+apply ry(-0.8041) 2 ctrl 1
+measure 1 1
+apply ry(1.2112) 1 ctrl 0
+apply ry(2.9489) 0 ctrl 3
+reset 1
+apply p(-2.4408) 2 ctrl !0
+reset 3
+apply ry(1.4852) 0 ctrl !1,!2
+measure 1 2
+apply mix 2,0 ctrl 3,!1
+apply s 1 ctrl !3
+measure 0 3
+apply mix 1,0 if 0=1
+apply ry(0.343) 1
+measure 3 2
+apply rx(-0.8193) 2 ctrl 3,!1 if 1=1
+apply rx(2.8482) 0
+measure 3 2
+apply ry(-1.7366) 3 ctrl 2,0 if 2=1
+apply rz(-2.7645) 1 ctrl 2,!3
+measure 1 2
+apply t 2 ctrl !1
+reset 1
+apply ry(-0.9078) 1 ctrl 0 if 0=1
+apply mix 2,0 ctrl 1
+apply ry(1.5283) 2
+measure 2 3
+apply swap 2,3
+apply ry(1.454) 0 ctrl 1,!2
+measure 3 1
+apply ry(1.3771) 3
+reset 1
+apply ry(1.5737) 0 ctrl 2,3 if 3=1
+apply z 3 ctrl 2
+measure 0 2
+apply y 0 ctrl 2
+apply rx(2.2272) 1 ctrl 0,!3
+reset 3
+apply s 1 ctrl 0
+apply rz(1.7001) 0 ctrl 3
+apply rx(-1.0288) 2
+measure 2 3
+apply ry(-2.5462) 2 ctrl !0,1
+apply ry(-2.065) 3 ctrl 1,2
+
+measure 2 3
+apply ry(2.5713) 0 ctrl 1 if 1=1
+apply p(0.732) 1
+reset 1
+apply s 1 ctrl !0
+measure 2 2
+apply y 1 ctrl 0
+apply ry(2.6224) 1
+apply s 1
+measure 2 2
+apply rx(-0.881) 1 ctrl 0,3 if 2=1
+
+apply rx(1.4264) 0 ctrl !3
+apply ry(-0.3366) 2 ctrl 0
+measure 0 0
+apply mix 3,0 ctrl 2 if 3=1
+apply y 1 ctrl 3,2
+measure 3 1
+
+apply p(-0.2315) 2 ctrl 3
+apply swap 1,2 ctrl 0
+measure 1 2
+apply ry(0.7974) 1 ctrl !2 if 2=0
+apply ry(0.4858) 2 ctrl !1
+apply rx(-0.7411) 2 ctrl 3,0
+# next block
+apply rx(-0.6655) 2 ctrl !0
+measure 1 1
+apply rz(2.9269) 0
+apply swap 1,3
+measure 0 0
+apply h 1 ctrl 3 if 0=0
+apply swap 1,0 ctrl !2,3
+apply ry(-0.5991) 2
+measure 3 3
+apply t 3 ctrl 1,0
+apply rz(-0.4044) 0 ctrl 3
+apply z 1
+reset 0
+apply p(2.6045) 0 ctrl 2,3
+reset 1
+apply ry(1.7173) 1 ctrl 0
+apply rz(1.2124) 2
+reset 1
+apply ry(-2.1693) 3 ctrl !2,!0 if 0=1
+apply ry(-1.6304) 3 ctrl 2
+measure 3 1
+apply s 1
+apply ry(1.3497) 2 ctrl 0
+reset 0
+apply h 0 ctrl 1
+# next block
+reset 0
+apply y 2 ctrl 1,0
+apply p(2.0913) 2 ctrl !0
+apply z 1 ctrl 2,0
+measure 3 2
+apply s 2
+reset 2
+apply ry(1.3816) 1 ctrl 3,2 if 0=0
+apply h 3 ctrl !2
+reset 0
+apply rz(-0.9525) 1 ctrl !3,!2
+apply h 1 ctrl 3
+measure 0 2
+apply rx(1.981) 0 ctrl 1,3 if 1=0
+# ---
+apply p(-0.3098) 0 ctrl !2,!1
+apply s 1 ctrl 0,3
+apply swap 0,3 ctrl 2
+# next block
+measure 1 2
+apply z 1 ctrl 3,2
+apply ry(0.5338) 3 ctrl !1
+apply h 0 ctrl 2,1
+measure 3 1
+apply mix 1,0 ctrl 2,3 if 0=0
+apply ry(-1.0556) 1
+apply z 0 ctrl 1
+apply p(1.827) 2
+measure 0 2
+apply h 1 ctrl !3 if 0=0
+apply ry(-1.8203) 3 ctrl 0
+apply h 2 ctrl 1,3
+apply x 0 ctrl !2,!1
+measure 1 0
+apply ry(2.3213) 3 ctrl !1,!2
+# ---
+measure 2 3
+apply y 3 ctrl 1
+measure 0 2
+apply ry(2.6465) 3 ctrl !0,2 if 0=0
+apply rx(-2.4459) 3 ctrl 2
+measure 0 0
+apply rx(-2.9013) 1 if 0=0
+apply rz(-1.8977) 1 ctrl 2
+apply y 0 ctrl !2,1
+apply h 0 ctrl 1
+reset 1
+apply ry(-2.7984) 0 ctrl 1 if 1=1
+apply rx(-2.9813) 2 ctrl 3,0
+apply t 3 ctrl 1
+apply s 3
+measure 3 0
+apply z 3 ctrl !0
+apply mix 0,2 ctrl 1
+reset 1
+apply h 2 ctrl 1
+apply s 0 ctrl 1,2
+apply h 0 ctrl !3
+measure 0 1
+# ---
+apply ry(-0.661) 3 if 3=0
+apply x 2
+apply rz(1.7752) 1 ctrl 3,!2
+apply ry(-1.4507) 2 ctrl 1
+measure 0 0
+apply rz(1.6824) 2 ctrl 3
+apply mix 0,3 ctrl 2
+apply ry(-2.876) 1 ctrl 2
+measure 3 1
+# next block
+apply rx(1.1215) 1 ctrl 2,0 if 2=0
+apply h 1 ctrl !3
+apply ry(1.049) 1 ctrl 0,2
+apply t 2 ctrl 1
+reset 2
+apply h 2 ctrl !1,!0 if 2=0
+apply mix 1,0 ctrl 2,!3
+apply swap 0,2
+measure 1 3
+apply rx(-1.3793) 3 if 2=1
+apply rz(0.8001) 0 ctrl !1
+apply rx(0.7879) 2 ctrl 3,1
+measure 0 0
+apply ry(2.232) 3 if 0=0
+apply ry(0.7133) 0 ctrl 1
+apply h 3 ctrl !2
+measure 0 2
+apply ry(-0.4936) 2 ctrl 3 if 1=0
+apply ry(-2.5495) 0
+apply mix 2,0 ctrl 3
+apply t 1
+measure 1 3
+apply ry(-2.3574) 1 ctrl 2
+apply ry(-0.4682) 1
+apply h 3
+measure 0 1
+apply mix 3,1 ctrl 0,2 if 1=1
+apply x 0 ctrl !2
+measure 0 1
+apply rx(-1.3173) 0 ctrl 3,!1 if 3=0
+
+apply t 1 ctrl 3,0
+reset 2
+apply z 1 ctrl 0
+apply rz(1.8198) 2 ctrl !3,!0
+apply y 1 ctrl !2,0
+measure 2 2
+apply h 1 ctrl !0,!3 if 2=1
+apply y 1 ctrl 2,0
+apply s 3 ctrl 0
+measure 0 3
+apply rx(2.6774) 2 ctrl !0 if 0=1
+apply ry(-0.8222) 0
+apply z 3 ctrl 2
+measure 1 2
+apply ry(-1.4624) 3 ctrl 0 if 3=1
+apply s 2
+apply rx(-1.2985) 0
+measure 3 2
+apply p(1.9619) 2 ctrl 1
+measure 2 0
+apply mix 1,2 if 0=1
+apply rx(1.8033) 2
+apply swap 0,2 ctrl 1
+apply swap 1,2 ctrl !3,0
+measure 0 2
+apply t 1 ctrl 0
+apply ry(0.8796) 2 ctrl 0,1
+apply mix 3,0 ctrl !1
+measure 0 3
+apply rz(1.2334) 0 ctrl 3
+apply x 1 ctrl 2
+apply swap 2,0 ctrl !3,1
+measure 1 3
+apply rx(0.5718) 3 ctrl 2,1
+reset 2
+apply rx(-0.5167) 0 ctrl 2
+reset 3
+apply ry(-2.9134) 2 ctrl !0
+apply ry(2.7264) 2
+measure 3 0
+# ---
+apply mix 2,0 ctrl 3 if 0=0
+apply z 2 ctrl !3,0
+measure 0 1
+apply ry(2.9783) 1 ctrl 0
+apply z 2 ctrl 3
+measure 3 2
+apply h 3 ctrl 2
+apply s 2 ctrl 3,0
+reset 1
+apply ry(2.7547) 0 ctrl 1
+apply ry(-0.6778) 3 ctrl 1
+apply swap 3,1 ctrl 0
+reset 2
+apply rx(-2.099) 2 ctrl 3 if 2=0
+apply z 3
+# ---
+apply y 2
+apply ry(1.4588) 2 ctrl 0
+measure 1 1
+apply y 1 ctrl !2,0
+apply ry(-2.2043) 0 ctrl 3
+measure 2 3
+
+apply mix 0,1 ctrl 3
+apply t 0
+measure 1 2
+apply rx(1.8596) 0 ctrl !1,2
+apply h 3
+measure 0 0
+measure 3 2
+measure 2 1

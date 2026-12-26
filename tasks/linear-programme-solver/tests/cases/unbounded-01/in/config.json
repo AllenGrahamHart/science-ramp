@@ -1,0 +1,6 @@
+{
+  "sense": "minimise",
+  "variables": "lp_variables.csv",
+  "constraints": "lp_constraints.csv",
+  "coefficients": "lp_coefficients.csv"
+}

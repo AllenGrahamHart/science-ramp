@@ -1,0 +1,11 @@
+Model for the series x_t (t = ..., -1, 0, 1, ...):
+
+    a(L) x_t = c + b(L) e_t
+
+L is the lag operator, L x_t = x_(t-1).
+a(L) and b(L) are polynomials in L whose coefficients are listed in lag_polynomials.csv:
+    a(L) = sum over rows of ar_coefficient * L^lag
+    b(L) = sum over rows of ma_coefficient * L^lag
+
+c = -1.45
+e_t is white noise with mean 0 and variance 0.392.

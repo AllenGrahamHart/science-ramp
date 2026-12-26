@@ -1,0 +1,6 @@
+{
+ "patients": 200,
+ "participants": 40,
+ "difference": 0.5,
+ "error": 0.05
+}

@@ -1,0 +1,16 @@
+{
+ "values": {
+  "mean_use": 18.955077931058838,
+  "hours_effect": 0.10118708136470497
+ },
+ "rtol": 0.035,
+ "atol": 0.0,
+ "tolerances": {
+  "mean_use": {
+   "rtol": 0.035
+  },
+  "hours_effect": {
+   "rtol": 0.08
+  }
+ }
+}

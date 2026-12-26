@@ -1,0 +1,1 @@
+--circuit /app/samples/2/in/circuit.txt --report 0,2

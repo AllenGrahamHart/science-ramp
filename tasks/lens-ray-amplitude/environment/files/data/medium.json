@@ -1,0 +1,9 @@
+{
+  "n0_s_per_km": 0.544,
+  "b_per_km": 0.0222,
+  "a_s_per_km": 0.0646,
+  "xc_km": 6.51,
+  "yc_km": -1.43,
+  "w_km": 1.22,
+  "receiver_line_x_km": 13.3
+}

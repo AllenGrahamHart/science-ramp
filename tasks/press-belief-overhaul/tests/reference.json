@@ -1,0 +1,11 @@
+{
+  "values": {
+    "expected_cost": 24.75529934564025,
+    "posterior_faulty": 0.01872393089903634,
+    "next_action": "run",
+    "cost_to_go": 15.537662210815123
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

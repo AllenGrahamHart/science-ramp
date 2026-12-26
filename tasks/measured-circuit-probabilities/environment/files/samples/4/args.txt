@@ -1,0 +1,1 @@
+--circuit /app/samples/4/in/gates.txt --report 2,0

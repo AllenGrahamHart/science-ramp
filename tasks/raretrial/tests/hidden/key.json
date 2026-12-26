@@ -1,0 +1,9 @@
+{
+ "trial": {
+  "patients": 200,
+  "participants": 40,
+  "difference": 0.5,
+  "error": 0.05
+ },
+ "best": 51.77
+}

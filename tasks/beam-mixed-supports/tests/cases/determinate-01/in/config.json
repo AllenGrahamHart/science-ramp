@@ -1,0 +1,9 @@
+{
+  "length": 4.591,
+  "segments": "beam_stiffness.csv",
+  "supports": "beam_supports.csv",
+  "point_loads": "beam_points.csv",
+  "distributed_loads": "beam_spread.csv",
+  "hinges": [],
+  "readings": [4.100, 1.630, 1.690, 1.910, 4.060, 2.940]
+}

@@ -1,0 +1,14 @@
+{
+  "values": {
+    "chern_numbers": [
+      1,
+      -1,
+      -1,
+      1
+    ],
+    "hall_conductance": 1
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

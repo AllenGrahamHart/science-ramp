@@ -1,0 +1,11 @@
+{
+  "values": {
+    "u_probe": 0.9474802148644996,
+    "max_nodal_error": 0.010101329768286371,
+    "l2_error": 0.002753756664559336,
+    "dirichlet_nodes": 62
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

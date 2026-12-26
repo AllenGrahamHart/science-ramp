@@ -1,0 +1,13 @@
+name,cost,lower,upper
+v1,-1.1,0,inf
+flow_2,0.39,0,inf
+x3,0.29,0,inf
+flow_4,0.34,-39.7,-39.7
+q5,-1.7,9.5,inf
+q6,-0.74,0,inf
+flow_7,-2,0,inf
+flow_8,-0.15,0,inf
+v9,0.96,-inf,-35.1
+x10,-0.13,0,inf
+flow_11,-0.1,0,inf
+x12,-9.5,0,inf

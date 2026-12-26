@@ -1,0 +1,18 @@
+{
+  "motor_inertia": 32.1,
+  "dish_inertia": {
+    "nominal": 58.11,
+    "min": 33.93,
+    "max": 92.44
+  },
+  "shaft_stiffness": {
+    "nominal": 17020.0,
+    "min": 11850.0,
+    "max": 22960.0
+  },
+  "shaft_damping": {
+    "nominal": 26.64,
+    "min": 15.11,
+    "max": 40.66
+  }
+}

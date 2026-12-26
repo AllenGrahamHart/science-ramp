@@ -1,0 +1,12 @@
+{
+  "values": {
+    "periapsis_km": 315.3831717745348,
+    "apoapsis_km": 638.1426261055908,
+    "precession_rad": 1.3424808041891643,
+    "proper_period_s": 0.050468301315664384,
+    "coordinate_period_s": 0.05454528292396398
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

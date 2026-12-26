@@ -1,0 +1,1 @@
+/app/samples/1/in/integrand.json /tmp/out/result.json

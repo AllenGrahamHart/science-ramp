@@ -1,0 +1,75 @@
+# 14 qubits, 4 bits
+qubits 14
+bits 4
+apply ry(-0.8717) 10
+apply rx(1.4223) 3 ctrl 10
+apply x 6
+apply p(1.6135) 6 ctrl 7,!13
+apply rz(2.574) 2 ctrl 11
+apply ry(-0.9191) 2 ctrl 5
+apply y 12 ctrl 5
+apply rx(-2.575) 6
+apply p(2.5258) 5 ctrl !1
+apply rx(0.3542) 13 ctrl !2
+apply swap 2,13
+apply ry(2.1859) 5
+apply y 1 ctrl !12,11
+apply ry(1.1249) 12
+apply rz(1.7167) 1
+apply ry(-2.3275) 5
+apply swap 6,7 ctrl !2
+apply rx(0.5682) 11 ctrl 2
+apply rx(1.2641) 5 ctrl 11,12
+apply ry(0.5368) 7
+apply ry(-1.6289) 13 ctrl 1,!12
+apply ry(-2.0275) 7
+apply ry(-1.9712) 5 ctrl 12
+apply x 7 ctrl !13,2
+apply p(-0.5834) 7 ctrl 12,5
+apply rx(-0.8419) 5
+apply rx(-1.083) 11 ctrl 7,13
+apply p(0.3421) 5 ctrl 6
+apply p(-0.3421) 5 ctrl 6
+apply rx(0.7902) 11 ctrl 7,13
+apply rx(0.2928) 11 ctrl 7,13
+apply rx(0.332) 5
+apply rx(0.5099) 5
+apply p(0.5834) 7 ctrl 12,5
+apply x 7 ctrl !13,2
+apply ry(1.252) 5 ctrl 12
+# next block
+apply ry(0.7192) 5 ctrl 12
+apply ry(2.0275) 7
+apply ry(0.6743) 13 ctrl 1,!12
+
+apply ry(0.9546) 13 ctrl 1,!12
+# next block
+apply ry(-0.2121) 7
+apply ry(-0.3247) 7
+apply rx(-1.2641) 5 ctrl 11,12
+apply rx(-0.5682) 11 ctrl 2
+apply swap 6,7 ctrl !2
+apply ry(1.2031) 5
+apply ry(1.1244) 5
+apply rz(-1.3524) 1
+apply rz(-0.3643) 1
+apply ry(-0.7904) 12
+apply ry(-0.3345) 12
+apply y 1 ctrl !12,11
+apply ry(-2.1859) 5
+apply swap 2,13
+apply rx(-0.2353) 13 ctrl !2
+apply rx(-0.1189) 13 ctrl !2
+apply p(-2.5258) 5 ctrl !1
+apply rx(0.702) 6
+apply rx(1.873) 6
+apply y 12 ctrl 5
+apply ry(0.5651) 2 ctrl 5
+apply ry(0.354) 2 ctrl 5
+apply rz(-2.574) 2 ctrl 11
+apply p(-1.6135) 6 ctrl 7,!13
+apply x 6
+measure 10 0
+apply rx(-1.2271) 10 ctrl !3 if 0=1
+measure 3 1
+measure 2 2

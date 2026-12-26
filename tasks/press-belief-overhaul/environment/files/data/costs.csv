@@ -1,0 +1,10 @@
+state,action,cost
+good,run,0
+good,overhaul,12
+worn,run,3
+worn,overhaul,12
+faulty,run,18
+faulty,overhaul,14
+good,end,0
+worn,end,9
+faulty,end,38

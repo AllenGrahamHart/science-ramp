@@ -1,0 +1,6 @@
+{
+  "sense": "minimise",
+  "variables": "variables.csv",
+  "constraints": "constraints.csv",
+  "coefficients": "coefficients.csv"
+}

@@ -1,0 +1,11 @@
+{
+  "values": {
+    "seam_energy": 264,
+    "top_column": 13,
+    "bottom_column": 21,
+    "carved_pixel": 74
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

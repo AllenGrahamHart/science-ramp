@@ -1,0 +1,9 @@
+{
+  "length": 38.487,
+  "segments": "segments.csv",
+  "supports": "supports.csv",
+  "point_loads": "point_loads.csv",
+  "distributed_loads": "distributed_loads.csv",
+  "hinges": [22.709, 15.983, 10.221],
+  "readings": [7.380, 28.370, 38.287, 20.850, 11.815, 33.112, 22.781, 37.229]
+}

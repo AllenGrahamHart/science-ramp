@@ -1,0 +1,6 @@
+{
+  "rating_coefficient": 1.326,
+  "rating_exponent": 1.5,
+  "lateral_inflow_m2_per_s": 0.00278,
+  "time_s": 1210
+}

@@ -1,0 +1,4 @@
+from_chainage_m,to_chainage_m,area_m2
+-inf,1600.0,11.55
+1600.0,14000.0,2.04
+14000.0,inf,7.48

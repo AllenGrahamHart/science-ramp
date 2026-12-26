@@ -1,0 +1,5 @@
+{
+  "nodes_file": "mesh/nodes.csv",
+  "triangles_file": "mesh/triangles.csv",
+  "probe": 17
+}

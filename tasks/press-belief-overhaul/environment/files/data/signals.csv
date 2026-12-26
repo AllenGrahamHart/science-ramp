@@ -1,0 +1,10 @@
+state,signal,probability
+good,pass,0.70
+good,marginal,0.23
+good,reject,0.07
+worn,pass,0.32
+worn,marginal,0.42
+worn,reject,0.26
+faulty,pass,0.14
+faulty,marginal,0.29
+faulty,reject,0.57

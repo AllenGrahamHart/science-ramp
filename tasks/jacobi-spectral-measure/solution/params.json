@@ -1,0 +1,5 @@
+{
+  "chain_file": "data/chain.csv",
+  "lead_file": "data/lead.json",
+  "energy": 0.478
+}

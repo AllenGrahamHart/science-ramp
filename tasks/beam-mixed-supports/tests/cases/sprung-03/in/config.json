@@ -1,0 +1,9 @@
+{
+  "length": 10.924,
+  "segments": "rev2_stiffness.csv",
+  "supports": "rev2_supports.csv",
+  "point_loads": "rev2_points.csv",
+  "distributed_loads": "rev2_spread.csv",
+  "hinges": [5.217],
+  "readings": [8.962, 6.910, 5.217, 5.218]
+}

@@ -1,0 +1,7 @@
+{
+  "data_file": "data/lag_polynomials.csv",
+  "intercept": -1.45,
+  "sigma2": 0.392,
+  "lag_k": 5,
+  "lag_m": 7
+}

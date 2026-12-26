@@ -1,0 +1,8 @@
+qubits 2
+bits 3
+apply h 0
+apply x 1 ctrl 0
+measure 0 0
+measure 1 1
+apply h 0
+measure 0 2

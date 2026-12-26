@@ -1,0 +1,17 @@
+{
+  "values": {
+    "unstable_mode_counts": [
+      0,
+      10,
+      11,
+      0,
+      4,
+      4
+    ],
+    "fastest_mode": 3,
+    "max_growth_rate": 0.26783063816083086
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

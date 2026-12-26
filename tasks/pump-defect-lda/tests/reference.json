@@ -1,0 +1,10 @@
+{
+  "values": {
+    "posterior_defective": 0.7157349427954728,
+    "scrapped_count": 25,
+    "cv_cost_per_pump": 0.35
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

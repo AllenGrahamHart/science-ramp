@@ -1,0 +1,12 @@
+{
+  "train_file": "data/bench_tests.csv",
+  "new_file": "data/new_pumps.csv",
+  "features": [
+    "vibration_mm_s",
+    "bearing_temp_rise_K",
+    "motor_current_A"
+  ],
+  "asked_id": "N619",
+  "cost_ratio": 6,
+  "folds": 5
+}

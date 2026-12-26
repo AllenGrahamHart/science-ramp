@@ -1,0 +1,71 @@
+# 15 qubits, 4 bits
+qubits 15
+bits 4
+matrix mix 2 0.11235662394225439 -0.071497143996715 0.7759303817303282 -0.5357669508330654 0.06528536104955897 -0.09779039699269236 0.2739814159684819 0.06526107685308875 -0.1435427876339601 -0.5931027820028903 -0.07524931897341493 0.07305996079864484 0.35349834503492017 0.5901852473752439 0.37607851029463435 0.04369883469389987 -0.008153159824689046 0.30025425137252254 0.23097829145241874 -0.01734780266486816 -0.1538408847266872 0.599065507880265 -0.19897302072447481 -0.6587808661584439 0.47991633239687576 -0.5379125672185454 0.054283160263326136 0.20805533003807658 0.024076472886647333 -0.3602346133214352 -0.08881491926126339 -0.5439301049002235
+apply ry(-1.4256) 14
+apply ry(1.0032) 3
+apply ry(-1.7415) 6
+apply ry(-0.7891) 10
+apply ry(-2.2653) 9
+apply ry(0.6453) 12
+apply ry(-1.2774) 5
+apply ry(1.6956) 2
+apply ry(1.1425) 0
+apply x 9 ctrl !0
+apply x 0 ctrl !10,6
+apply mix 2,5 ctrl 3
+apply ry(-2.6822) 6 ctrl 3
+apply rz(1.4007) 0 ctrl 12
+apply swap 10,12 ctrl 3,!6,!5
+apply s 9 ctrl 2,!5,10
+apply ry(2.5535) 10 ctrl 3,6,9
+apply y 3 ctrl 6
+apply rx(0.8167) 5 ctrl 2,!14,6
+apply h 0 ctrl 5
+apply ry(-0.3197) 14 ctrl 6
+apply t 9 ctrl !5
+apply rx(0.533) 0
+apply x 3 ctrl 14
+apply x 3 ctrl 12
+apply x 13 ctrl 2
+apply x 7 ctrl 6
+apply x 1 ctrl 3
+apply x 8 ctrl !5,2
+apply x 11 ctrl 5,!14
+apply x 4 ctrl 5
+apply s 3 ctrl !8,!1,9,!11
+apply x 12
+apply x 5 ctrl 0,!8
+apply rz(-0.4435) 12 ctrl 8
+apply x 1 ctrl 9,4,!3,8
+apply x 5 ctrl 11
+apply p(-0.423) 11
+apply swap 1,14 ctrl !8
+apply rz(-0.5761) 5 ctrl 3,!7,!0,!10
+apply swap 2,14 ctrl !4,!9,11,!0
+apply z 5
+apply z 12 ctrl 14,5
+apply x 14 ctrl 3
+apply z 5 ctrl 2,14
+apply x 5 ctrl 2
+apply s 6 ctrl 7,1
+apply s 11 ctrl 7,8,!3,9
+apply swap 8,1 ctrl 0
+apply swap 2,8 ctrl !9,6,7,4
+apply h 7
+apply h 8
+apply h 8 ctrl !13
+
+measure 14 0
+apply ry(-0.233) 1 ctrl 3 if 0=1
+apply rz(2.0264) 5 ctrl 13 if 0=0
+reset 0
+apply t 11
+apply swap 13,5
+apply x 6 ctrl 0,13
+apply p(-2.4204) 0 ctrl !12
+apply x 8
+apply ry(-2.9947) 2 ctrl 12,14
+measure 1 1
+measure 7 2
+measure 13 3

@@ -1,0 +1,1 @@
+/app/samples/3/in/data.csv /app/samples/3/in/penalties.csv /tmp/out/coefficients.csv

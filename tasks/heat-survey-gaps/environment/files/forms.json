@@ -1,0 +1,42 @@
+{
+  "versions": {
+    "H4": {
+      "annual_mwh": {
+        "type": "decimal",
+        "places": 1,
+        "min": 0.0,
+        "max": 999.9,
+        "if_outside": "ask again"
+      },
+      "hours_on": {
+        "type": "integer",
+        "min": 0,
+        "max": 24,
+        "if_outside": "ask again"
+      }
+    },
+    "H2": {
+      "annual_mwh": {
+        "type": "decimal",
+        "places": 1,
+        "min": 0.0,
+        "max": 10.0,
+        "if_outside": "clear field and continue"
+      },
+      "hours_on": {
+        "type": "integer",
+        "min": 0,
+        "max": 24,
+        "if_outside": "ask again"
+      }
+    }
+  },
+  "loaded_on_tablets": {
+    "Ashwell": "H4",
+    "Brackley": "H4",
+    "Corrie": "H4",
+    "Dunmore": "H4",
+    "Eskmouth": "H2",
+    "Fenwick": "H4"
+  }
+}

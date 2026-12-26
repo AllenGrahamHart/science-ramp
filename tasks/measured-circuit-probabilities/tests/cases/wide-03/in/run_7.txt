@@ -1,0 +1,76 @@
+# 16 qubits, 4 bits
+qubits 16
+bits 4
+matrix mix 2 0.7560363822734805 0.21206449032154662 0.0851585728544588 -0.1057516534491824 -0.44534938624721554 -0.06101343378686296 0.01195776722164383 0.40348549262084205 -0.18248894329293164 -0.45453362139386905 0.33821634046565124 -0.527447856754867 -0.15029004283130107 -0.28352832747402446 -0.48299406811837453 0.17676752742835736 0.031544781780837604 0.15606731370060534 -0.014179284631983011 -0.032402227495073536 -0.13633889425094484 0.7568619050902244 -0.5955988592238478 -0.16501734850080374 0.3328867153936087 -0.08584269493104871 -0.7153658000135992 -0.27563360901831596 0.16812845392404382 -0.2743546265894726 -0.2635456166113067 -0.347996295967211
+apply ry(1.4796) 10
+apply ry(-1.7793) 14
+apply ry(2.1196) 1
+apply ry(-0.8338) 2
+apply ry(1.145) 5
+apply ry(-1.3612) 12
+apply ry(-1.0494) 9
+apply ry(-1.7993) 3
+apply ry(-2.0743) 13
+apply s 14 ctrl !13
+apply t 2 ctrl 3,9,12
+apply s 3 ctrl 1,5,13
+apply rz(0.3562) 2 ctrl !13
+apply ry(2.549) 12 ctrl 13,9,!1
+apply rz(-1.6029) 3
+apply p(2.4948) 9 ctrl !2
+apply h 14
+apply x 14 ctrl !10
+apply swap 5,3 ctrl !10,1,!14
+apply y 3 ctrl !5
+apply rx(2.3618) 14 ctrl 1
+apply s 10 ctrl 9
+apply z 3
+apply ry(-2.7753) 13
+apply h 12 ctrl 9
+apply swap 12,3 ctrl 13,5
+apply ry(-1.0321) 14
+apply rx(0.3946) 5 ctrl !12
+apply rx(2.6289) 1 ctrl 13
+apply ry(-2.2053) 9 ctrl 13
+apply rz(2.9422) 10
+apply x 8 ctrl 10,!9
+apply x 11 ctrl !9
+apply x 4 ctrl 12,10
+apply x 15 ctrl 3,14
+apply x 0 ctrl 10,!1
+apply x 6 ctrl 2,1
+apply x 7 ctrl !13,!5
+apply t 8 ctrl !11
+apply s 8 ctrl 0
+apply x 4 ctrl 9,8
+apply x 7 ctrl !8,!5
+apply rz(2.5045) 10 ctrl 7
+apply rz(-2.4195) 14 ctrl 12
+apply z 15 ctrl 12,3,14,!6
+apply rz(-1.6275) 11 ctrl !12,1
+apply s 8 ctrl 3
+
+apply p(2.3219) 3 ctrl !9
+# next block
+apply x 6 ctrl !13,5,!3,12
+apply x 4 ctrl 5
+apply z 3 ctrl 2,13,0,7
+apply s 4 ctrl !3
+apply rx(0.447) 11
+apply rx(2.0227) 7
+apply ry(2.6504) 7 ctrl !11,9
+measure 9 0
+apply ry(-0.9663) 12 ctrl 8,6 if 0=1
+apply x 12 ctrl 0,9 if 0=1
+reset 10
+apply x 2
+apply x 5 ctrl 14
+apply z 15 ctrl 10
+apply x 5
+apply t 1 ctrl 10,13
+apply s 11 ctrl 9
+apply s 13 ctrl 4,!11
+apply rx(2.2003) 7 ctrl !9
+measure 9 1
+measure 7 2
+measure 3 3

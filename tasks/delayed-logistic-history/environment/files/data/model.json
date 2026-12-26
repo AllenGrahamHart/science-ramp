@@ -1,0 +1,6 @@
+{
+  "growth_rate_per_day": 0.299,
+  "carrying_capacity_per_litre": 215,
+  "maturation_delay_days": 3.70,
+  "end_day": 23.125
+}

@@ -1,0 +1,5 @@
+name,cost,lower,upper
+x1,5,0,inf
+x2,3,0,3
+x3,-3,-inf,inf
+x4,2,-1,2

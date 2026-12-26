@@ -1,0 +1,7 @@
+{
+  "data_file": "data/elements.csv",
+  "frequency_hz": 119000000.0,
+  "length_m": 0.025,
+  "theta_deg": 82,
+  "phi_deg": 230
+}

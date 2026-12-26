@@ -1,0 +1,9 @@
+{
+  "data_file": "data/absorption.csv",
+  "energies": [
+    1.95,
+    5.29,
+    7.05,
+    9.49
+  ]
+}

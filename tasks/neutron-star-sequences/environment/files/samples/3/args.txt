@@ -1,0 +1,1 @@
+/app/samples/3/in/eos.csv /app/samples/3/in/requests.csv /tmp/out/stars.csv

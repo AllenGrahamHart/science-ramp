@@ -1,0 +1,4 @@
+{
+  "offers_file": "data/enrolment.csv",
+  "harvest_file": "data/harvest.csv"
+}

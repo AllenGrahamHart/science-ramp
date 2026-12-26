@@ -1,0 +1,64 @@
+# exported gate list
+qubits 3
+bits 3
+apply ry(-0.8692) 0
+apply rz(2.3104) 0
+apply h 1
+apply x 2 ctrl 1
+apply x 1 ctrl 0
+apply h 0
+measure 0 0
+
+measure 1 1
+apply x 2 if 1=1
+apply z 2 if 0=1
+reset 0
+reset 1
+apply p(0.6603) 2
+apply h 2
+apply rx(-0.4545) 2
+apply ry(2.1927) 2
+apply ry(-1.1633) 2
+apply ry(-1.0294) 2
+apply rx(0.4545) 2
+apply h 2
+apply p(-0.3776) 2
+apply p(-0.2827) 2
+apply h 1
+apply x 0 ctrl 1
+apply x 1 ctrl 2
+apply h 2
+measure 2 0
+measure 1 1
+apply x 0 if 1=1
+apply z 0 if 0=1
+reset 2
+reset 1
+apply ry(2.8458) 0
+apply x 0
+apply y 0
+apply y 0
+apply x 0
+apply ry(-0.7346) 0
+apply ry(-2.1112) 0
+apply h 1
+apply x 2 ctrl 1
+apply x 1 ctrl 0
+apply h 0
+
+measure 0 0
+measure 1 1
+apply x 2 if 1=1
+apply z 2 if 0=1
+reset 0
+reset 1
+apply h 2
+apply rx(-2.5212) 2
+apply rx(-1.1252) 2
+apply rx(1.1252) 2
+apply rx(1.9168) 2
+apply rx(0.6044) 2
+apply h 2
+apply rz(-2.3104) 2
+apply ry(0.8692) 2
+measure 2 2

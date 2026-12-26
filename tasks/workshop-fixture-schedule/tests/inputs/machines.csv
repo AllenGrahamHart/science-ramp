@@ -1,0 +1,7 @@
+machine,fixture_now,bare_setup_min
+LATHE,C,24
+MILL,C,27
+BORER,A,26
+GRINDER,B,27
+DRILL,B,21
+LAPPER,D,26

@@ -1,0 +1,4 @@
+{
+  "periods": 6,
+  "initial_distribution": {"good": 0.78, "worn": 0.18, "faulty": 0.04}
+}

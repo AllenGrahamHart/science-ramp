@@ -1,0 +1,22 @@
+{
+  "values": {
+    "density_at_end": 231.57628797564132,
+    "peak_day": 8.617541080241553,
+    "peak_density": 294.65952314317553,
+    "decay_rate": 0.0668978201962614,
+    "period": 16.66250540973615
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {
+    "density_at_end": {
+      "rtol": 0.0001
+    },
+    "peak_day": {
+      "rtol": 0.0001
+    },
+    "peak_density": {
+      "rtol": 0.0001
+    }
+  }
+}

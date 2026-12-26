@@ -1,0 +1,9 @@
+{
+  "length": 69.356,
+  "segments": "bridge-stiffness.csv",
+  "supports": "bridge-supports.csv",
+  "point_loads": "bridge-points.csv",
+  "distributed_loads": "bridge-spread.csv",
+  "hinges": [],
+  "readings": [7.593, 49.900, 48.520, 8.870, 22.671, 9.080, 69.350]
+}

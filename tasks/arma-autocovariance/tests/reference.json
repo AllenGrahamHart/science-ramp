@@ -1,0 +1,11 @@
+{
+  "values": {
+    "mean": -2.5618374558303887,
+    "variance": 0.593984495496134,
+    "autocovariance": -0.028933276104566395,
+    "autocorrelation": 0.016536239308250142
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

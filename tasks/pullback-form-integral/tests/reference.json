@@ -1,0 +1,9 @@
+{
+  "values": {
+    "omega_integral": 37.9248046875,
+    "dalpha_integral": 22.10625
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}

@@ -1,0 +1,10 @@
+id,quantity,value
+R1,max_mass,
+R2,mass,0.978213
+R3,mass,0.787179
+R4,central_pressure,5.985893e+33
+R5,mass,1.646564
+R6,central_pressure,5.929689e+34
+R7,central_pressure,3.162148e+35
+R8,central_pressure,2.152954e+35
+R9,mass,1.923055

@@ -1,0 +1,11 @@
+{
+  "plan_starts": "2032-01-05 06:00",
+  "best_possible_finish_min": 1031,
+  "required_finish_min": 1103,
+  "service": {
+    "machine": "LATHE",
+    "minutes": 82,
+    "earliest_start_min": 242,
+    "latest_finish_min": 627
+  }
+}

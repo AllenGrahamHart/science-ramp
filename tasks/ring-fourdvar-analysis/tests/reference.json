@@ -1,0 +1,10 @@
+{
+  "values": {
+    "initial_value": 4.29166557354951,
+    "final_value": 2.5598374760749425,
+    "cost": 22.163768688621573
+  },
+  "rtol": 1e-06,
+  "atol": 0.0,
+  "tolerances": {}
+}
